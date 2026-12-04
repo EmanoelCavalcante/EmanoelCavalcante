@@ -79,14 +79,12 @@ Na área corporativa, tenho contato com automação de monitoramento de TI, manu
 
 ## `04 / GitHub Analytics`
 
-O painel resume repositórios públicos próprios, estrelas e linguagens por bytes reportados pelo GitHub. O GitHub Actions atualiza os dados semanalmente. A cobra percorre o gráfico público de contribuições; atividade privada e streaks não são estimados.
-
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats/profile-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/stats/profile-light.svg" />
-  <img src="assets/stats/profile-light.svg" width="100%" alt="GitHub Analytics: repositórios públicos, estrelas e distribuição de linguagens" />
+  <img src="assets/stats/profile-light.svg" width="100%" alt="GitHub Analytics: commits, contribuições, pull requests, issues, estrelas, repositórios, streaks, linguagens e atividade de 12 meses" />
 </picture>
 
 <br />
@@ -94,10 +92,12 @@ O painel resume repositórios públicos próprios, estrelas e linguagens por byt
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/animations/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/animations/github-contribution-grid-snake.svg" />
-  <img src="assets/animations/github-contribution-grid-snake.svg" width="100%" alt="Animação da cobra no gráfico real de contribuições do GitHub" />
+  <img src="assets/animations/github-contribution-grid-snake.svg" width="100%" alt="Cobra animada sobre o gráfico de contribuições do GitHub" />
 </picture>
 
 </div>
+
+Contribuições privadas entram somente como totais agregados. Para habilitá-las, crie um token classic com a permissão mínima `read:user`, habilite no perfil a exibição de contagens privadas e salve-o em **Settings → Secrets and variables → Actions** como `PROFILE_STATS_TOKEN`. Nomes e dados de repositórios privados não são consultados.
 
 ## `05 / Developer terminal`
 
