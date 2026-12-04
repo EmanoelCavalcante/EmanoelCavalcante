@@ -77,16 +77,16 @@ Proposta de pesquisa para infraestrutura computacional inteligente em instituiç
 
 Na área corporativa, tenho contato com automação de monitoramento de TI, manutenção preventiva, integração de sistemas, testes automatizados e controle de acesso. Os projetos relacionados são privados; não publico código, credenciais, endereços ou dados operacionais.
 
-## `04 / GitHub em dados`
+## `04 / GitHub Analytics`
 
-Os cartões abaixo são gerados a partir dos repositórios públicos e atualizados semanalmente pelo GitHub Actions. Linguagens são ponderadas pelos bytes reportados pelo GitHub. O painel não estima contribuições, streaks ou atividade privada.
+O painel resume repositórios públicos próprios, estrelas e linguagens por bytes reportados pelo GitHub. O GitHub Actions atualiza os dados semanalmente. A cobra percorre o gráfico público de contribuições; atividade privada e streaks não são estimados.
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats/profile-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/stats/profile-light.svg" />
-  <img src="assets/stats/profile-light.svg" width="100%" alt="Resumo atualizado dos repositórios públicos, estrelas e distribuição de linguagens" />
+  <img src="assets/stats/profile-light.svg" width="100%" alt="GitHub Analytics: repositórios públicos, estrelas e distribuição de linguagens" />
 </picture>
 
 <br />
