@@ -30,7 +30,7 @@ Tenho interesse em arquitetura de software e sistemas distribuídos. No momento,
 <img src="https://skillicons.dev/icons?i=java,spring,maven,python,postgres,mysql,sqlite&theme=dark" alt="Java, Spring Boot, Maven, Python, PostgreSQL, MySQL e SQLite" />
 
 **PLATAFORMA & FERRAMENTAS**<br />
-<img src="https://skillicons.dev/icons?i=docker,linux,debian,git,github,githubactions,postman,idea,vscode&theme=dark" alt="Docker, Linux, Debian, Git, GitHub, GitHub Actions, Postman, IntelliJ IDEA e VS Code" />
+<img src="https://skillicons.dev/icons?i=docker,linux,debian,git,github,githubactions,postman&theme=dark" alt="Docker, Linux, Debian, Git, GitHub, GitHub Actions, Postman" />
 
 **WEB**<br />
 <img src="https://skillicons.dev/icons?i=js,ts,html,css&theme=dark" alt="JavaScript, TypeScript, HTML e CSS" />
