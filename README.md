@@ -1,85 +1,137 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,45:111827,100:0f172a&height=190&section=header&text=Emanoel%20Cavalcante&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=35&desc=Backend%20Java%20%7C%20Software%20Engineering%20%7C%20Automation&descAlignY=57&descSize=17" alt="Emanoel Cavalcante" />
+<img src="assets/banners/hero.svg" width="100%" alt="Emanoel Cavalcante — Backend Developer; Java, Spring Boot e engenharia de software. Ilustração de uma estação de trabalho com terminais e servidores em azul ciano." />
 
-### Desenvolvedor Backend em formação
+<br />
 
-Java • Spring Boot • APIs REST • Automação • Linux
+[![Backend Developer](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=800&color=54D6FF&center=true&vCenter=true&width=720&height=42&lines=Backend+Developer;Java+%26+Spring+Boot;Software+Engineering;Linux+%26+Automation;Building+solutions+for+real-world+problems)](https://git.io/typing-svg)
 
-<a href="https://www.linkedin.com/in/emanoel-cavalcante"><img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-<a href="mailto:emanoelcavalcante067@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+**Java · Spring Boot · APIs REST · Linux · Automação**
 
-<img src="https://komarev.com/ghpvc/?username=EmanoelCavalcante&label=Visualizações&color=111827&style=flat" alt="Visualizações do perfil" />
+[LinkedIn](https://www.linkedin.com/in/emanoel-cavalcante) · [E-mail](mailto:emanoelcavalcante067@gmail.com) · [Repositórios](https://github.com/EmanoelCavalcante?tab=repositories)
 
 </div>
 
-## Sobre mim
+---
 
-Sou estudante de **Sistemas de Informação na Universidade Federal Rural da Amazônia (UFRA)** e Jovem Aprendiz de TI na PAGRISA.
+## `01 / Sobre mim`
 
-Meu foco é desenvolvimento backend com Java e Spring Boot, construindo APIs, sistemas de negócio e automações para resolver problemas reais. Minha experiência em infraestrutura complementa o desenvolvimento de software, especialmente em integração de sistemas, monitoramento, segurança e operação de aplicações.
+Sou estudante de **Sistemas de Informação na UFRA** e **Jovem Aprendiz de TI na PAGRISA**. Estou me formando como desenvolvedor backend, com foco em Java e Spring Boot, enquanto conecto desenvolvimento de software à experiência prática com automação, monitoramento, integração de sistemas e infraestrutura.
 
-## Stack tecnológica
+Tenho interesse em arquitetura de software e sistemas distribuídos. No momento, aprofundo meus conhecimentos em engenharia de software e estudo **Go**.
 
-| Área | Tecnologias |
-| :--- | :--- |
-| Backend | Java, Spring Boot, Spring Data JPA, Hibernate, Python, Maven |
-| Bancos de dados | PostgreSQL, MySQL, SQLite |
-| APIs e segurança | REST, JWT, OpenAPI/Swagger, RBAC |
-| Infraestrutura | Linux, Docker, Docker Compose, Git, GitHub |
-| Integrações e ferramentas | Zabbix, GLPI, NetBox, Postman, Insomnia |
-| Frontend | HTML, CSS, JavaScript, TypeScript |
+> Gosto de entender o problema, modelar uma solução e construir sistemas que possam evoluir com clareza.
+
+## `02 / Stack de trabalho`
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,maven,python,postgres,mysql,docker,linux,git,github,postman,js&theme=dark&perline=6" alt="Tecnologias de desenvolvimento" />
+
+**BACKEND & DADOS**<br />
+<img src="https://skillicons.dev/icons?i=java,spring,maven,python,postgres,mysql,sqlite&theme=dark" alt="Java, Spring Boot, Maven, Python, PostgreSQL, MySQL e SQLite" />
+
+**PLATAFORMA & FERRAMENTAS**<br />
+<img src="https://skillicons.dev/icons?i=docker,linux,debian,git,github,githubactions,postman,idea,vscode&theme=dark" alt="Docker, Linux, Debian, Git, GitHub, GitHub Actions, Postman, IntelliJ IDEA e VS Code" />
+
+**WEB**<br />
+<img src="https://skillicons.dev/icons?i=js,ts,html,css&theme=dark" alt="JavaScript, TypeScript, HTML e CSS" />
+
 </div>
 
-## Projetos e experiência prática
+**Também uso:** Zabbix · GLPI · NetBox · Swagger · Hibernate · JWT<br />
+**Em aprendizado:** Go
 
-### Projetos corporativos
+## `03 / Projetos em destaque`
 
-**Automação de monitoramento de TI** — Desenvolvimento de soluções de monitoramento e notificações, integração entre serviços, controle de acesso, testes automatizados, documentação técnica e preparação para implantação.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EmanoelCavalcante/delivery-api"><img src="assets/projects/delivery-api.svg" width="100%" alt="Delivery API — Java, Spring Boot e PostgreSQL" /></a>
+      <p>API REST para um sistema de delivery, com catálogo, pedidos, adicionais, combos, pagamentos e rotas administrativas. Desenvolvida com Java 21, Spring Boot e PostgreSQL, com JWT e integração a storage.</p>
+      <p><a href="https://github.com/EmanoelCavalcante/delivery-api">Ver repositório →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EmanoelCavalcante/petcare-manager"><img src="assets/projects/petcare.svg" width="100%" alt="PetCare Manager — sistema web para petshops" /></a>
+      <p>Sistema web para gerenciamento de petshops, em evolução. O projeto atual explora HTML, CSS e JavaScript e serve de base para ampliar a solução fullstack.</p>
+      <p><a href="https://github.com/EmanoelCavalcante/petcare-manager">Ver repositório →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EmanoelCavalcante/Sistema-de-chamadas"><img src="assets/projects/calls.svg" width="100%" alt="Sistema de Chamadas — Java, Android e SQLite" /></a>
+      <p>Aplicação Java para registro e controle de presença de alunos, utilizando JDBC/SQLite e arquitetura em camadas.</p>
+      <p><a href="https://github.com/EmanoelCavalcante/Sistema-de-chamadas">Ver repositório →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EmanoelCavalcante/universal-agents-skill"><img src="assets/projects/agent-skills.svg" width="100%" alt="Universal Agent Skills — biblioteca versionada de skills para múltiplas IAs" /></a>
+      <p>Biblioteca versionada de 17 skills em português para mentoria, programação, planejamento, avaliação e contextualização, com adaptadores e scripts de instalação e validação.</p>
+      <p><a href="https://github.com/EmanoelCavalcante/universal-agents-skill">Ver repositório →</a></p>
+    </td>
+  </tr>
+</table>
 
-**Sistema de manutenção preventiva** — Desenvolvimento backend com Java e Spring Boot, integração com sistemas de gestão de ativos e modelagem de processos de manutenção.
+### Pesquisa acadêmica · EduNexus
 
-*Os repositórios corporativos são privados. Informações internas, código e dados operacionais não são disponibilizados neste perfil.*
+Proposta de pesquisa para infraestrutura computacional inteligente em instituições de ensino, envolvendo Linux, gerenciamento centralizado e inteligência artificial local. **É uma proposta acadêmica em desenvolvimento, não um produto finalizado.**
 
-### Portfólio público
+### Experiência aplicada
 
-| Projeto | Descrição | Tecnologias |
-| :--- | :--- | :--- |
-| [Delivery API](https://github.com/EmanoelCavalcante/delivery-api) | API REST para gerenciamento de cardápio, produtos e pedidos de delivery. | Java, Spring Boot, PostgreSQL, JWT |
-| [PetCare Manager](https://github.com/EmanoelCavalcante/petcare-manager) | Sistema web para gerenciamento de petshops e clientes. | HTML, CSS, JavaScript |
-| [Sistema de Chamadas](https://github.com/EmanoelCavalcante/Sistema-de-chamadas) | Aplicação Android para gerenciamento de alunos e chamadas, com organização em camadas. | Java, Android, SQLite |
+Na área corporativa, tenho contato com automação de monitoramento de TI, manutenção preventiva, integração de sistemas, testes automatizados e controle de acesso. Os projetos relacionados são privados; não publico código, credenciais, endereços ou dados operacionais.
 
-### Pesquisa acadêmica
+## `04 / GitHub em dados`
 
-**EduNexus** — Proposta acadêmica de infraestrutura computacional inteligente para instituições de ensino, baseada em Linux, gerenciamento centralizado e integração de inteligência artificial local.
-
-## Engenharia de software
-
-- Modelagem de domínio e regras de negócio.
-- Arquitetura em camadas e separação de responsabilidades.
-- Integrações entre APIs e sistemas existentes.
-- Testes automatizados, segurança e controle de acesso.
-- Versionamento, revisão de código e documentação técnica.
-- Containerização, observabilidade e preparação para implantação.
-
-## Atualmente estudando
-
-- Aprofundamento em Java, Spring Boot e arquitetura de software.
-- Testes com JUnit e Mockito, CI/CD e segurança de aplicações.
-- Go como próxima linguagem para desenvolvimento backend.
-- Sistemas operacionais, redes e sistemas distribuídos.
-
-## Objetivo profissional
-
-Busco oportunidades como desenvolvedor backend Java, estágio em desenvolvimento de software ou posições júnior, com interesse em sistemas de negócio, integrações e engenharia de software.
+Os cartões abaixo são gerados a partir dos repositórios públicos e atualizados semanalmente pelo GitHub Actions. Linguagens são ponderadas pelos bytes reportados pelo GitHub. O painel não estima contribuições, streaks ou atividade privada.
 
 <div align="center">
 
-**Construir. Entender. Testar. Melhorar.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats/profile-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats/profile-light.svg" />
+  <img src="assets/stats/profile-light.svg" width="100%" alt="Resumo atualizado dos repositórios públicos, estrelas e distribuição de linguagens" />
+</picture>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:111827,100:050505&height=100&section=footer" alt="Rodapé" />
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/animations/github-contribution-grid-snake.svg" />
+  <img src="assets/animations/github-contribution-grid-snake.svg" width="100%" alt="Animação da cobra no gráfico real de contribuições do GitHub" />
+</picture>
+
+</div>
+
+## `05 / Developer terminal`
+
+<div align="center">
+<img src="assets/illustrations/terminal.svg" width="100%" alt="Terminal Linux com interesses, stack atual e estado ativo: aprendendo e construindo." />
+</div>
+
+```bash
+$ whoami
+emanoel-cavalcante
+
+$ printf '%s\n' "$CURRENT_STACK"
+Java | Spring Boot | PostgreSQL | Docker
+
+$ cat learning.txt
+Go
+Software Engineering
+System Design
+
+$ systemctl status developer
+Active: learning and building
+```
+
+## `06 / Contato`
+
+Estou aberto a oportunidades de aprendizado, colaboração e desenvolvimento backend.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=54D6FF)](https://www.linkedin.com/in/emanoel-cavalcante)
+[![E-mail](https://img.shields.io/badge/E--mail-0B1220?style=for-the-badge&logo=gmail&logoColor=54D6FF)](mailto:emanoelcavalcante067@gmail.com)
+
+<img src="assets/banners/footer.svg" width="100%" alt="Horizonte tecnológico noturno com servidores, circuitos e fluxo de dados em ciano." />
+
+*Building software. Solving problems. Always learning.*
 
 </div>

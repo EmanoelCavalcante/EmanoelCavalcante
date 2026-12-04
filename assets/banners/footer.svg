@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" role="img" aria-labelledby="t d">
+  <title id="t">Horizonte tecnológico noturno</title><desc id="d">Silhueta de uma cidade tecnológica com servidores e conexões luminosas ciano.</desc>
+  <defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#0b1827"/><stop offset="1" stop-color="#05090f"/></linearGradient><linearGradient id="l"><stop stop-color="#26bce6" stop-opacity="0"/><stop offset=".5" stop-color="#52dcff" stop-opacity=".8"/><stop offset="1" stop-color="#26bce6" stop-opacity="0"/></linearGradient></defs>
+  <rect width="1200" height="150" rx="16" fill="url(#b)"/>
+  <path d="M0 113h80V77h65v36h36V51h80v62h42V88h67v25h40V62h91v51h55V82h68v31h40V45h92v68h35V72h73v41h39V87h65v26h50V59h87v54h55v37H0z" fill="#08111b" stroke="#16334a"/>
+  <g fill="#17425c" opacity=".8"><path d="M95 88h7v8h-7zm22 0h7v8h-7zm73-22h9v9h-9zm25 0h9v9h-9zm55 31h8v8h-8zm80 1h8v8h-8zm102-26h8v8h-8zm24 0h8v8h-8zm152 0h8v8h-8zm97-31h9v9h-9zm26 0h9v9h-9zm59 43h8v8h-8zm22 0h8v8h-8zm124-10h8v8h-8zm25 0h8v8h-8z"/></g>
+  <g fill="none" stroke="#42cfee" stroke-opacity=".48"><path d="M0 120h165l22-20h110l28 19h137l25-23h89"/><path d="M1200 121h-175l-22-20H890l-30 19H730l-27-24h-71"/><path d="M558 113V78l20-18 18 18v35m-49 0v-20m80 20V87"/></g>
+  <path d="M0 132h1200" stroke="url(#l)" stroke-width="2"/>
+  <g transform="translate(1090 69)" fill="#51dcff"><circle r="3"/><circle cx="-42" cy="37" r="2"/><circle cx="-100" cy="-16" r="2"/></g>
+</svg>

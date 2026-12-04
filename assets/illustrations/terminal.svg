@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" role="img" aria-labelledby="t d">
+  <title id="t">Terminal Linux</title><desc id="d">Janela de terminal em tema escuro mostrando identidade, interesses, stack e estado do desenvolvedor.</desc>
+  <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#0c1724"/><stop offset="1" stop-color="#07101a"/></linearGradient></defs>
+  <rect x="1" y="1" width="898" height="258" rx="15" fill="url(#b)" stroke="#24445b" stroke-width="2"/>
+  <path d="M2 44h896" stroke="#24445b"/><circle cx="25" cy="23" r="5" fill="#ff657a"/><circle cx="45" cy="23" r="5" fill="#ffc65b"/><circle cx="65" cy="23" r="5" fill="#5ddd9c"/>
+  <text x="450" y="28" fill="#829cae" font-family="monospace" font-size="12" text-anchor="middle">emanoel@workstation: ~</text>
+  <g font-family="monospace" font-size="14">
+    <text x="30" y="77" fill="#57dfff">$ whoami</text><text x="30" y="99" fill="#d8e6ee">emanoel-cavalcante</text>
+    <text x="30" y="134" fill="#57dfff">$ cat interests.txt</text><text x="30" y="156" fill="#b0c4d2">Backend Development · Software Architecture</text><text x="30" y="177" fill="#b0c4d2">Linux · Automation · Distributed Systems</text>
+    <text x="30" y="212" fill="#57dfff">$ echo $CURRENT_STACK</text><text x="30" y="235" fill="#b0c4d2">Java | Spring Boot | PostgreSQL | Docker</text>
+    <path d="M526 64v169" stroke="#1e3b51"/>
+    <text x="554" y="77" fill="#57dfff">$ cat learning.txt</text><text x="554" y="100" fill="#b0c4d2">Go · Software Engineering</text><text x="554" y="122" fill="#b0c4d2">System Design</text>
+    <text x="554" y="165" fill="#57dfff">$ systemctl status developer</text><circle cx="562" cy="194" r="4" fill="#5ddd9c"/><text x="575" y="199" fill="#5ddd9c">Active: learning and building</text>
+    <text x="554" y="229" fill="#6e8799">uptime: always curious</text>
+  </g>
+</svg>
